@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JUST4 V.I · 4vi 收藏站</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+
+<nav class="site-nav">
+    <div class="nav-inner container">
+        <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">✦</span>
+            <span class="brand-text">4vi</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html" class="is-active">首页</a>
+            <a href="archive.html">考古区</a>
+            <a href="photos.html">照片区</a>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <section class="hero container">
+        <p class="eyebrow">private archive · SEUNGRI</p>
+        <h1>JUST4<br><em>V.I</em></h1>
+        <p class="hero-sub">如果有一天你见到我的话，我会是这样的模样</p>
+        <div class="hero-actions">
+            <a class="btn btn-primary" href="archive.html">进入考古区</a>
+            <a class="btn btn-ghost" href="photos.html">进入照片区</a>
+        </div>
+    </section>
+
+    <section class="entries container">
+        <a class="entry-card" href="archive.html">
+            <span class="entry-index">01 / ARCHIVE</span>
+            <h2>考古区</h2>
+            <p>过往的舞台、综艺、直播与采访物料，按分类标签整理。所有视频仅跳转 B 站，本站不存储。</p>
+            <span class="entry-tags" aria-hidden="true">
+                <span>舞台</span><span>个人综艺</span><span>团综</span><span>视频采访</span><span>直播</span><span>影视作品</span>
+            </span>
+            <span class="entry-go">进入考古区 →</span>
+        </a>
+        <a class="entry-card entry-card--photo" href="photos.html">
+            <span class="entry-index">02 / GALLERY</span>
+            <h2>照片区</h2>
+            <p>点开图片简介里有网盘链接。</p>
+            <span class="entry-mosaic" id="homePreview" aria-hidden="true"></span>
+            <span class="entry-go">进入照片区 →</span>
+        </a>
+    </section>
+
+    <section class="latest container">
+        <div class="latest-head">
+            <h2>最近收录</h2>
+            <a class="text-link" href="archive.html">查看全部物料 →</a>
+        </div>
+        <ol class="latest-list" id="homeLatest"></ol>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner container">
+        <div class="footer-note">
+            <p class="footer-brand">4vi · 个人收藏，仅供自用</p>
+            <p>本站不存储、不嵌入任何视频资源，所有视频均以超链接形式跳转至 B 站；图片仅用于个人欣赏与整理，版权归原作者所有。</p>
+        </div>
+        <p class="footer-mark" aria-hidden="true">✦</p>
+    </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', site.initHome);
+</script>
+</body>
+</html>

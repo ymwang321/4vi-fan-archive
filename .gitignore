@@ -1,0 +1,21 @@
+# 系统
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+*.iml
+
+# 缓存
+cache/
+*.log
+.httplog
+
+# 临时脚本（部署不需要）
+serve.js
+
+# 本地产物
+dist/
+build/
+*.local

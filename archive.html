@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>考古区 · 4vi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-archive">
+
+<nav class="site-nav">
+    <div class="nav-inner container">
+        <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">✦</span>
+            <span class="brand-text">4vi</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">首页</a>
+            <a href="archive.html" class="is-active">考古区</a>
+            <a href="photos.html">照片区</a>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <header class="section-head container">
+        <p class="eyebrow">module 01 · archive</p>
+        <h1>考古区</h1>
+        <p class="lede">把过去的舞台、综艺、直播、采访和影视作品，一件一件收进抽屉里。这里只做整理与索引，所有内容都以链接形式跳转，本站不存储、不嵌入任何视频资源。</p>
+    </header>
+
+    <section class="container">
+        <nav class="filters" id="archiveFilters" aria-label="按分类筛选物料"></nav>
+
+        <div class="material-list" id="archiveList"></div>
+
+        <div class="empty-state" id="archiveEmpty" hidden>
+            <strong>这里还没有物料</strong>
+            <span>去 data/materials.json 添加条目吧。</span>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner container">
+        <div class="footer-note">
+            <p class="footer-brand">4vi · 个人收藏，仅供自用</p>
+            <p>本站不存储、不嵌入任何视频资源，所有视频均以超链接形式跳转至 B 站；图片仅用于个人欣赏与整理，版权归原作者所有。</p>
+        </div>
+        <p class="footer-mark" aria-hidden="true">✦</p>
+    </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', site.initArchive);
+</script>
+</body>
+</html>

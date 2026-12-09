@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>照片区 · 4vi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-photos">
+
+<nav class="site-nav">
+    <div class="nav-inner container">
+        <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">✦</span>
+            <span class="brand-text">4vi</span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html">首页</a>
+            <a href="archive.html">考古区</a>
+            <a href="photos.html" class="is-active">照片区</a>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <header class="section-head container">
+        <p class="eyebrow">module 02 · gallery</p>
+        <h1>照片区</h1>
+        <p class="lede">点开图片简介里有网盘链接。支持左右翻页，键盘 ← → 也可以。</p>
+    </header>
+
+    <section class="container">
+        <nav class="filters" id="photoFilters" aria-label="按图片分类筛选"></nav>
+
+        <div class="gallery" id="photoGallery"></div>
+
+        <div class="empty-state" id="photoEmpty" hidden>
+            <strong>这里还没有照片</strong>
+            <span>去 data/photos.json 添加图片吧。</span>
+        </div>
+    </section>
+</main>
+
+<div class="lightbox" id="lightbox" hidden aria-hidden="true" aria-label="图片预览">
+    <button type="button" class="lb-close" id="lbClose" aria-label="关闭预览">×</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="上一张">‹</button>
+    <figure class="lb-stage">
+        <img id="lbImage" alt="">
+        <figcaption>
+            <div class="lb-title-row">
+                <span id="lbTitle"></span>
+                <span id="lbMeta"></span>
+            </div>
+            <p id="lbDesc"></p>
+        </figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="下一张">›</button>
+</div>
+
+<footer class="site-footer">
+    <div class="footer-inner container">
+        <div class="footer-note">
+            <p class="footer-brand">4vi · 个人收藏，仅供自用</p>
+            <p>本站不存储、不嵌入任何视频资源，所有视频均以超链接形式跳转至 B 站；图片仅用于个人欣赏与整理，版权归原作者所有。</p>
+        </div>
+        <p class="footer-mark" aria-hidden="true">✦</p>
+    </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', site.initPhotos);
+</script>
+</body>
+</html>
