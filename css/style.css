@@ -7,7 +7,7 @@
     --bg: #f3f7fc;
     --bg-soft: #eaf1f8;
     --surface: #ffffff;
-    --ink: #2f2a30;
+    --ink: rgb(20, 66, 113);
     --ink-soft: #6b7480;
     --ink-faint: #9aa4b0;
     --line: #dbe4ee;
@@ -637,7 +637,7 @@ button {
     padding: 6px 14px;
     border-radius: 6px;
     background: var(--ink);
-    color: #fff;
+    color: #ffffff;
     font-size: 13px;
     text-decoration: none;
     letter-spacing: .04em;
