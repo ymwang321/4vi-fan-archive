@@ -30,6 +30,17 @@
     });
   }
 
+  // 升序：时间越远越靠前
+  function sortByDateAsc(items) {
+    return items.slice().sort(function (a, b) {
+      const da = parseDate(a.date), db = parseDate(b.date);
+      if (!da && !db) return 0;
+      if (!da) return 1;
+      if (!db) return -1;
+      return da - db;
+    });
+  }
+
   function cleanUrl(u) {
     if (!u) return '';
     return u.trim();
@@ -108,7 +119,7 @@
 
     // 筛选
     const items = activeTag ? materials.filter(function (m) { return m.category === activeTag; }) : materials;
-    const sorted = sortByDateDesc(items);
+    const sorted = sortByDateAsc(items);
 
     if (!sorted.length) {
       listEl.innerHTML = '';
